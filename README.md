@@ -8,13 +8,14 @@ Repositorio para entregas de atividades do professor Fabiano Bezerra Menegidio d
 ```text
 .
 ├── README.md
-├── Exercícios_Python_AntonioSaurin_6D.ipynb   # Notebook com lista prática de nivelamento / algoritmos
+├── Exercícios_Python_[Álison][D][6°].ipynb   # Notebook com lista prática de nivelamento / algoritmos
+└── Salvando_a_Eleição_Norte_Americana_de_1936_com_DataScience.ipynb
 ```
 ---
 
 ## 📚 Conteúdo Programático & Arquivos
 
-### 1. `Exercícios_Python_AntonioSaurin_6D.ipynb`
+### 1. `Exercícios_Python_[Álison][D][6°].ipynb`
 Notebook desenvolvido no Google Colab contendo a resolução comentada de 50 exercícios de lógica de programação, algoritmos clássicos, estruturas de dados e manipulação numérica em Python.
 
 #### Tópicos abordados no notebook:
